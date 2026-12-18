@@ -176,7 +176,7 @@ Everything is stored locally in your browser. There are no accounts, no analytic
 
 | Allowed | Condition |
 | :--- | :--- |
-| Use, copy, modify, merge, publish, and distribute the code and extension for personal or commercial projects. | **Credit required:** You must include the original copyright notice and [LICENSE](./LICENSE) in all copies or substantial portions of the software. |
+| Use, copy, modify, merge, publish, and distribute the code and extension for personal projects not for commercial projects. | **Credit required:** You must include the original copyright notice and [LICENSE](./LICENSE) in all copies or substantial portions of the software. |
 
 See [LICENSE](./LICENSE) for full terms.
 
